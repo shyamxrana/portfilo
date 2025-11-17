@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shyam Rana — Frontend Developer</title>
+  <meta name="description" content="Portfolio of Your Name — Frontend Developer. UI design, interactions, responsive builds." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:,"> <!-- add your favicon path if you have one -->
+</head>
+<body>
+  <!-- Neon particle-ish background -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="grid-neon"></div>
+  </div>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">SR<span>PORTFOLIO</span></a>
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 class="name">Hi, I’m <i><span class="accent">Shyam Rana</span></i></h1>
+          <p class="subtitle">Frontend Developer — crafting modern, pixel-perfect interfaces.</p>
+          <div class="typewrap" aria-hidden="false">
+            <span id="type">Designing high-performance UI</span><span class="cursor">|</span>
+          </div><br>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Hire Me</a>
+          </div>
+
+          <div class="quick-links">
+            <a href="#" class="micro">Resume</a>
+            <a href="#" class="micro">GitHub</a>
+            <a href="#" class="micro">LinkedIn</a>
+            <a href="#" class="micro">Instagram</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-hidden="true">
+          <!-- mock device / card -->
+          <div class="card-screen">
+            <div class="mock-top">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mock-content">
+              <h4>Featured Project</h4>
+              <p>Interactive dashboard UI — animations, accessibility, responsive.</p>
+              <div class="chips">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>"I'm a developer who enjoys building modern, intuitive, and fast-loading web interfaces. My strength lies in combining clean design with thoughtful interactions to create meaningful user experiences. Whether it's crafting micro-animations or optimizing page speed, I put attention into the small details that make a product feel premium."</p>
+            <ul class="about-list">
+              <li><strong>Location:</strong> New Delhi, India</li>
+              <li><strong>Role:</strong> Frontend Developer / UI Engineer</li>
+              <li><strong>Interests:</strong> UI Animations, Micro-interactions, UX Writing</li>
+            </ul>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>1.5+</h3>
+              <p>Years experience</p>
+            </div>
+            <div class="stat">
+              <h3>3+</h3>
+              <p>Projects shipped</p>
+            </div>
+            <div class="stat">
+              <h3>10k+</h3>
+              <p>Users reached</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="container reveal">
+        <h2 class="section-title">Skills</h2><br>
+        <div class="skills-grid">
+          <div class="skill">
+            <label>HTML</label>
+            <div class="skill-bar" data-value="95"><span></span></div>
+          </div>
+          <div class="skill">
+            <label>CSS</label>
+            <div class="skill-bar" data-value="90"><span></span></div>
+          </div>
+          <div class="skill">
+            <label>JavaScript</label>
+            <div class="skill-bar" data-value="80"><span></span></div>
+          </div>
+          <div class="skill">
+            <label>Responsive Design</label>
+            <div class="skill-bar" data-value="92"><span></span></div>
+          </div>
+          <div class="skill">
+            <label>TailWind</label>
+            <div class="skill-bar" data-value="92"><span></span></div>
+          </div>
+          <div class="skill">
+            <label>React</label>
+            <div class="skill-bar" data-value="92"><span></span></div>
+          </div>
+          <div class="skill">
+            <label>Ui Libary</label>
+            <div class="skill-bar" data-value="92"><span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="container reveal">
+        <h2 class="section-title">Selected Projects</h2>
+        <p class="muted">A curated set of projects that showcase UI, interactions and responsiveness.</p>
+
+        <div class="project-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card" tabindex="0" data-title="Interactive Dashboard" data-desc="A responsive dashboard with charts, filters and accessible tables." data-tags="HTML, CSS, JS" data-link="#">
+            <div class="pc-thumb"></div>
+            <div class="pc-body">
+              <h3>Interactive Dashboard</h3>
+              <p>Admin dashboard UI with analytics and micro-interactions.</p>
+              <div class="pc-meta"><span>Web App</span><span>2025</span></div>
+              <button class="btn btn-sm open-project">Preview</button>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card" tabindex="0" data-title="Landing Clone" data-desc="Pixel-perfect clone of a modern SaaS landing with responsive hero and pricing." data-tags="HTML, CSS" data-link="#">
+            <div class="pc-thumb"></div>
+            <div class="pc-body">
+              <h3>SaaS Landing Clone</h3>
+              <p>Clean marketing page with animations and careful spacing.</p>
+              <div class="pc-meta"><span>Landing</span><span>2024</span></div>
+              <button class="btn btn-sm open-project">Preview</button>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card" tabindex="0" data-title="Micro-UI Kit" data-desc="A small UI component library: buttons, inputs, cards with tokens." data-tags="CSS, JS" data-link="#">
+            <div class="pc-thumb"></div>
+            <div class="pc-body">
+              <h3>Micro UI Kit</h3>
+              <p>Reusable components, design tokens and accessibility guidelines.</p>
+              <div class="pc-meta"><span>Library</span><span>2024</span></div>
+              <button class="btn btn-sm open-project">Preview</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT MODAL -->
+    <div id="project-modal" class="modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" aria-label="Close project" data-close>✕</button>
+        <h3 id="modal-title">Project title</h3>
+        <p id="modal-desc">Project description</p>
+        <div id="modal-tags" class="modal-tags"></div>
+        <div class="modal-actions">
+          <a id="modal-live" class="btn" href="#" target="_blank">Open Live</a>
+          <a href="#" class="btn btn-ghost" id="modal-code" target="_blank">View Code</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container reveal">
+        <h2 class="section-title">Contact</h2>
+        <p class="muted">Got an interesting project? Let’s build it.</p>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-grid">
+            <label>
+              <span class="label-text">Name</span>
+              <input type="text" name="name" required />
+            </label>
+
+            <label>
+              <span class="label-text">Email</span>
+              <input type="email" name="email" required />
+            </label>
+
+            <label class="full">
+              <span class="label-text">Message</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div id="form-status" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+
+        
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Shyam Rana — Frontend Developer</small>
+        <div class="social">
+          <a href="#" aria-label="GitHub">GH</a>
+          <a href="#" aria-label="LinkedIn">LI</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
